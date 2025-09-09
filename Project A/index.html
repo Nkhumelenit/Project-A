@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emkay Portfolio</title>
+
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="styles/styles.css">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    
+  <!-- Dark/Light mode -->
+  <div class="container">
+    <label class="theme-switch">
+      <input type="checkbox" id="theme-toggle"> 
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="#hero" class="logo">PORT<span>FOLIO</span></a>
+    
+    <!-- Navigation Links -->
+    <div class="nav-links" id="menulist">
+      <a href="#hero" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    
+    <!-- Menu Icon -->
+    <div class="menu-icon" id="menu-btn">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <!-- Profile LEFT -->
+      <div class="profile-container">
+        <div class="profile-wrapper">
+          <img src="images/me.jpg" alt="Profile picture" class="profile-img">
+          <div class="glow-effect"></div>
+        </div>
+      </div>
+      <!-- Text RIGHT -->
+      <div class="hero-text">
+        <h1>Code the Future with <span class="brand">Emkay</span></h1>
+        <h2>Web Developer</h2>
+        <p>I build responsive and modern websites from scratch, ensuring seamless performance and beautiful design.</p>
+        <div class="btn-group">
+          <a href="#projects" class="btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+          <a href="#contact" class="btn"><i class="fas fa-paper-plane"></i> Contact Me</a>
+           <a href="#contact" class="btn"><i class="fas fa-paper-plane"></i> Hire Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p>Welcome to my portfolio! i'm Tshifhiwa Nkhumeleni, a skilled and creative web developer with a passion for creating beautiful, responsive and user-friendly websites.</p>
+        <p>I love developing websites because every project challenges me to find new creative ways to design and solve problems. My passion for coding pushes me to learn continuously and build better experiences for users.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills-container">
+      <div class="skill">
+        <p class="skill-title">HTML</p>
+        <div class="skill-bar"><span class="skill-fill" style="width: 90%"></span></div>
+      </div>
+      <div class="skill">
+        <p class="skill-title">CSS</p>
+        <div class="skill-bar"><span class="skill-fill" style="width: 80%"></span></div>
+      </div>
+      <div class="skill">
+        <p class="skill-title">JavaScript</p>
+        <div class="skill-bar"><span class="skill-fill" style="width: 80%"></span></div>
+      </div>
+      <div class="skill">
+        <p class="skill-title">Database (SQL)</p>
+        <div class="skill-bar"><span class="skill-fill" style="width: 90%"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+<section class="projects" id="projects">
+  <h2 class="section-title">My Projects</h2>
+  <div class="projects-grid">
+    
+    <div class="project-card">
+      <img src="images/co.png" alt="Dashboard project" class="project-img">
+      <div class="project-info">
+        <h3>Project 1: Coffee Shop Website</h3>
+        <p>Built a coffee shop website only using HTML and CSS.</p>
+        <!-- GitHub link (only one) -->
+        <a href="https://github.com/Nkhumelenit/Project-wall" target="_blank" class="github-link">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/pot.png" alt="Portfolio project" class="project-img">
+      <div class="project-info">
+        <h3>Project 2: Portfolio Website</h3>
+        <p>A responsive portfolio website showcasing my skills and projects.</p>
+        <a href="https://github.com/Nkhumelenit/Portfolio" target="_blank" class="github-link">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/relm.png" alt="E-commerce app" class="project-img">
+      <div class="project-info">
+        <h3>Project 3: Library System</h3>
+        <p>Built a Library Management System called Read Relm Library using Java and Dbms.</p>
+        <a href="https://github.com/Nkhumelenit/Library_management_system" target="_blank" class="github-link">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/bank.png" alt="Bank system project" class="project-img">
+      <div class="project-info">
+        <h3>Project 4: Bank System Website</h3>
+        <p>Built a Bank system website using C++ — my first project.</p>
+        <a href="https://github.com/Nkhumelenit/BANK" target="_blank" class="github-link">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Hire Me Section -->
+<section id="hire" class="hire-section">
+  <h2 class="section-title">Hire Me</h2>
+  <div class="hire-content">
+    <p>
+      I’m open to freelance opportunities, collaborations, and full-time roles.
+      If you think I’d be a great fit for your project or team, let’s connect!
+    </p>
+    <a href="#contact" class="button">Get in Touch</a>
+    <a href="files/cv.pdf" download class="button">⬇️ Download My CV</a>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <p>If you’d like to get in touch, feel free to reach out using the form below or via my contact details.</p>
+
+  <div class="contact-container">
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <p><strong>Email:</strong> nkhumelenitshifhiwa8@gmail.com</p>
+      <p><strong>Phone:</strong> +27 73 318 7162</p>
+      <p><strong>Location:</strong> Johannesburg, South Africa</p>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-content">
+      <div class="footer-logo">Em<span>kay</span></div>
+      <p class="footer-text">Creating digital experiences that illuminate the future of web development.</p>
+      <div class="social-links">
+        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+      </div>
+      <p class="copyright">© 2025 Emkay Portfolio.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
